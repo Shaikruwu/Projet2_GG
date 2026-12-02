@@ -1,1 +1,0 @@
-packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html","k":"18"},{"l":"org.example.projet2.matrice"},{"l":"org.example.projet2.rushhour"}];updateSearchResults();

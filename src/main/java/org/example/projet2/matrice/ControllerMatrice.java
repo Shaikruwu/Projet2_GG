@@ -142,6 +142,7 @@ public class ControllerMatrice {
                 break;
             case 2: //Multiplication, gérée dans un thread.
                 Thread thread = new Thread(() -> matriceR = matrice1.multiplier(matrice2));
+                thread.setDaemon(true);
                 thread.start();
                 try {
                     thread.join();
