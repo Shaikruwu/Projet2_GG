@@ -115,8 +115,8 @@ public class ControllerMatrice {
             for (int j = 0; j < matrice1.getNbColonne(); j++){
                 try{
                     matrice1.getMatrice()[i][j] = Double.parseDouble(tabText1[i][j].getText());
-                } catch (NumberFormatException e) {
-                    textError.setText("Erreur: Une des valeurs est invalide.");
+                } catch (Exception e) {
+                    textError.setText("Erreur: Une des valeurs est invalide ou non insérée.");
                     throw new RuntimeException(e);
                 }
             }
@@ -126,12 +126,13 @@ public class ControllerMatrice {
             for (int j = 0; j < matrice2.getNbColonne(); j++){
                 try{
                     matrice2.getMatrice()[i][j] = Double.parseDouble(tabText2[i][j].getText());
-                } catch (NumberFormatException e) {
-                    textError.setText("Erreur: Une des valeurs est invalide.");
+                } catch (Exception e) {
+                    textError.setText("Erreur: Une des valeurs est invalide ou non insérée.");
                     throw new RuntimeException(e);
                 }
             }
         }
+
 
         switch (mode) {
             case 0: // Addition
